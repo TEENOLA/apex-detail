@@ -31,7 +31,7 @@ function ChatWidget() {
       return "Our Interior Deep Clean starts from $129 — full vacuum, steam clean, leather conditioning, and odour elimination.";
     }
     if (text.includes("mobile")) {
-      return "Yes! We offer mobile detailing within 20km of Toronto for exterior washes and interior cleans, starting from $169. A $30 travel fee applies. Mobile ceramic coating isn't available.";
+      return "Yes! We offer mobile detailing within 20km of Dallas for exterior washes and interior cleans, starting from $169. A $30 travel fee applies. Mobile ceramic coating isn't available.";
     }
     if (
       text.includes("how long") ||
@@ -59,7 +59,7 @@ function ChatWidget() {
       text.includes("address") ||
       text.includes("where")
     ) {
-      return "We're located at 142 Lakeshore Blvd, Toronto, ON. Mon-Sat, 8am-6pm!";
+      return "We're located at 142 Lakeshore Blvd, Dallas, TX. Mon-Sat, 8am-6pm!";
     }
     if (
       text.includes("book") ||

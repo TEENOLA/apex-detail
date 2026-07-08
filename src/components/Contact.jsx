@@ -69,7 +69,7 @@ function Contact() {
                 📍
               </span>
               <span className="font-inter text-[14px] text-apex-muted">
-                142 Lakeshore Blvd, Toronto, ON
+                142 Lakeshore Blvd, Dallas, TX
               </span>
             </div>
             <div className="flex items-center gap-4">

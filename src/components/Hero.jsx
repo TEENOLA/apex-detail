@@ -10,7 +10,7 @@ function Hero() {
       </div>
       <div className="relative z-10 px-6 sm:px-8 md:px-16 lg:px-24 py-24 w-full max-w-4xl">
         <p className="font-inter text-[11px] font-medium uppercase tracking-widest text-[#c9a84c] mb-6">
-          Premium Auto Detailing · Toronto, ON
+          Premium Auto Detailing · Dallas, TX
         </p>
         <h1 className="font-syne font-extrabold text-[clamp(2.2rem,6vw,6rem)] text-white leading-none mb-8">
           Your car.

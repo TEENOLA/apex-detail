@@ -43,7 +43,7 @@ export const services = [
     id: 6,
     name: "Mobile Detailing",
     description:
-      "We come to you. Available within 20km of Toronto. Travel fee applies.",
+      "We come to you. Available within 20km of Dallas. Travel fee applies.",
     price: "From $169",
     icon: "📍",
   },
@@ -54,7 +54,7 @@ export const testimonials = [
     id: 1,
     text: "Brought my BMW in for a full detail and ceramic coat. Looks better than when I drove it off the lot.",
     name: "Marcus T.",
-    location: "Toronto, ON",
+    location: "Dallas, TX",
   },
   {
     id: 2,
@@ -87,7 +87,7 @@ export const faqs = [
     id: 3,
     question: "Do you offer mobile detailing?",
     answer:
-      "Yes — we offer mobile detailing for exterior washes and interior cleans within a 20km radius of our Toronto location. Mobile ceramic coating is not available. A travel fee of $30 applies for mobile bookings.",
+      "Yes — we offer mobile detailing for exterior washes and interior cleans within a 20km radius of our Dallas location. Mobile ceramic coating is not available. A travel fee of $30 applies for mobile bookings.",
   },
   {
     id: 4,
