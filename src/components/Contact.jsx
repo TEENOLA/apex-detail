@@ -61,7 +61,7 @@ function Contact() {
                 ✉️
               </span>
               <span className="font-inter text-[14px] text-apex-muted">
-                hello@apexdetail.ca
+                hello@apexdetail.tx
               </span>
             </div>
             <div className="flex items-center gap-4">
@@ -69,7 +69,7 @@ function Contact() {
                 📍
               </span>
               <span className="font-inter text-[14px] text-apex-muted">
-                142 Lakeshore Blvd, Dallas, TX
+                2847 Elm Street, Dallas, TX 75226
               </span>
             </div>
             <div className="flex items-center gap-4">
