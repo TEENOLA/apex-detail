@@ -60,13 +60,13 @@ export const testimonials = [
     id: 2,
     text: "Incredibly thorough. They got pet hair out of my seats that I thought was permanent. Highly recommend.",
     name: "Sarah K.",
-    location: "Mississauga, ON",
+    location: "Austin, TX",
   },
   {
     id: 3,
     text: "Fast, professional, and fairly priced. My go-to shop for all my detailing needs.",
     name: "David O.",
-    location: "Brampton, ON",
+    location: "Dallas, TX",
   },
 ];
 
